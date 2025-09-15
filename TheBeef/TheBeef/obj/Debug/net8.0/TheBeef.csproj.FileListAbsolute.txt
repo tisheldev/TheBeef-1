@@ -1,0 +1,15 @@
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\bin\Debug\net8.0\TheBeef.exe
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\bin\Debug\net8.0\TheBeef.deps.json
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\bin\Debug\net8.0\TheBeef.runtimeconfig.json
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\bin\Debug\net8.0\TheBeef.dll
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\bin\Debug\net8.0\TheBeef.pdb
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\obj\Debug\net8.0\TheBeef.GeneratedMSBuildEditorConfig.editorconfig
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\obj\Debug\net8.0\TheBeef.AssemblyInfoInputs.cache
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\obj\Debug\net8.0\TheBeef.AssemblyInfo.cs
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\obj\Debug\net8.0\TheBeef.csproj.CoreCompileInputs.cache
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\obj\Debug\net8.0\TheBeef.sourcelink.json
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\obj\Debug\net8.0\TheBeef.dll
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\obj\Debug\net8.0\refint\TheBeef.dll
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\obj\Debug\net8.0\TheBeef.pdb
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\obj\Debug\net8.0\TheBeef.genruntimeconfig.cache
+C:\GIT\Hafifa\Ram\TheBeef\TheBeef\TheBeef\TheBeef\obj\Debug\net8.0\ref\TheBeef.dll

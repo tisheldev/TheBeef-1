@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "seats": 2,
+    "isAviliable": false
+  },
+  {
+    "id": "2",
+    "seats": 4,
+    "isAviliable": false
+  },
+  {
+    "id": "3",
+    "seats": 4,
+    "isAviliable": true
+  },
+  {
+    "id": "4",
+    "seats": 8,
+    "isAviliable": true
+  },
+  {
+    "id": "5",
+    "seats": 4,
+    "isAviliable": false
+  },
+  {
+    "id": "6",
+    "seats": 4,
+    "isAviliable": false
+  }
+]
